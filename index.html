@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>問卷隨機分配中</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <script>
+    const surveys = [
+      "https://forms.gle/bASx355wsk6eSR9AA",
+      "https://forms.gle/hNF78wa8cXsFD4hd6",
+      "https://forms.gle/VHEHSxjrDPYSxKFn7",
+      "https://forms.gle/ie2dqHAFro4V3NAH7",
+      "https://forms.gle/XnQAW1LNnxoUpPyy8"
+    ];
+
+    const randomIndex = Math.floor(Math.random() * surveys.length);
+    window.location.href = surveys[randomIndex];
+  </script>
+</head>
+
+<body>
+  <h2>問卷分配中，請稍候...</h2>
+  <p>系統正在隨機分配問卷版本。</p>
+</body>
+</html>
